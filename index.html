@@ -1,13 +1,35 @@
 <!doctype html>
-<html lang="en">
+<html lang="de">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>memoryapp</title>
+    <title>Memory Game</title>
   </head>
+
   <body>
-    <div id="app"></div>
+    <div id="app">
+      <main>
+        <section id="home-page">
+          <p>It's play time.</p>
+          <h1>Ready to play?</h1>
+          <button>Play</button>
+        </section>
+
+        <section id="settings-page" hidden>
+          <!-- Settings -->
+        </section>
+
+        <section id="game-page" hidden>
+          <!-- Game board -->
+        </section>
+
+        <section id="game-over-page" hidden>
+          <!-- Game over and winner -->
+        </section>
+      </main>
+    </div>
+
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
