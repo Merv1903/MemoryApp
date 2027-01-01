@@ -1,20 +1,40 @@
+
 <!doctype html>
 <html lang="de">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.png" />
+    <link rel="icon" type="image/png" href="/images/favicon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Almarai:wght@400&family=Red+Rose:wght@700&display=swap"
+      rel="stylesheet"
+    />
+
     <title>Memory Game</title>
   </head>
 
   <body>
     <div id="app">
       <main>
-        <section id="home-page">
-          <p>It's play time.</p>
-          <h1>Ready to play?</h1>
-          <button>Play</button>
-        </section>
+       <section id="home-page" class="home-content">
+  <div class="home-text">
+    <p class="home-subtitle">It's play time.</p>
+    <h1 class="home-title">Ready to play?</h1>
+  </div>
+
+  <button type="button" aria-label="Start the game">
+    <img src="/images/Home_Settings/play_button_settings.png" alt="" />
+  </button>
+
+  <img
+    class="controller-image"
+    src="/images/Home_Settings/controller_picture_home.png"
+    alt="Game controller"
+  />
+</section>
 
         <section id="settings-page" hidden>
           <!-- Settings -->
