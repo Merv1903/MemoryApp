@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="de">
   <head>
@@ -19,25 +18,107 @@
   <body>
     <div id="app">
       <main>
-       <section id="home-page" class="home-content">
-  <div class="home-text">
-    <p class="home-subtitle">It's play time.</p>
-    <h1 class="home-title">Ready to play?</h1>
-  </div>
+        <section id="home-page" class="home-content">
+          <div class="home-text">
+            <p class="home-subtitle">It's play time.</p>
+            <h1 class="home-title">Ready to play?</h1>
+          </div>
 
-  <button type="button" aria-label="Start the game">
-    <img src="/images/Home_Settings/play_button_settings.png" alt="" />
-  </button>
+          <button type="button" aria-label="Start the game">
+            <img
+              class="play-button"
+              src="/images/Home_Settings/play_button_settings.png"
+              alt=""
+            />
+            <img
+              class="play-button-hover"
+              src="/public/images/Home_Settings/play_button_hover_settings.png"
+              alt=""
+            />
+          </button>
 
-  <img
-    class="controller-image"
-    src="/images/Home_Settings/controller_picture_home.png"
-    alt="Game controller"
-  />
-</section>
+          <img
+            class="controller-image"
+            src="/images/Home_Settings/controller_picture_home.png"
+            alt="Game controller"
+          />
+        </section>
 
         <section id="settings-page" hidden>
-          <!-- Settings -->
+          <h1>Settings</h1> 
+
+          <div class="settings-content">
+            <div class="settings-options">
+              <section class="settings-category">
+                <h2>Game themes</h2>
+
+                <label>
+                  <input type="radio" name="theme" value="gaming" />
+                  Gaming Theme
+                </label>
+
+                <label>
+                  <input type="radio" name="theme" value="da-projects" />
+                  DA Projects Theme
+                </label>
+
+                <label>
+                  <input type="radio" name="theme" value="foods" />
+                  Foods Theme
+                </label>
+              </section>
+
+              <section class="settings-category">
+                <h2>Choose Player</h2>
+
+                <label>
+                  <input type="radio" name="player" value="blue" />
+                  Blue
+                </label>
+
+                <label>
+                  <input type="radio" name="player" value="orange" />
+                  Orange
+                </label>
+              </section>
+
+              <section class="settings-category">
+                <h2>Board Size</h2>
+
+                <label>
+                  <input type="radio" name="board-size" value="16" />
+                  16 Cards
+                </label>
+
+                <label>
+                  <input type="radio" name="board-size" value="24" />
+                  24 Cards
+                </label>
+
+                <label>
+                  <input type="radio" name="board-size" value="36" />
+                  36 Cards
+                </label>
+              </section>
+            </div>
+
+            <div class="settings-preview">
+              <!-- Theme preview -->
+
+              <div class="settings-summary">
+                <span>Themes</span>
+                <span>Player</span>
+                <span>Board size</span>
+
+                <button type="button" disabled>
+                  <img
+                    src="/images/Settings/start_button_disabled.png"
+                    alt=""
+                  />
+                </button>
+              </div>
+            </div>
+          </div>
         </section>
 
         <section id="game-page" hidden>

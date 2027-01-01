@@ -1,0 +1,83 @@
+
+#settings-page {
+  min-height: 100vh;
+  padding: 60px 8%;
+  background-color: #303131;
+  color: #ffffff;
+  font-family: 'Almarai', sans-serif;
+}
+
+#settings-page h1 {
+  margin: 0 0 50px;
+  font-family: 'Red Rose', sans-serif;
+  font-size: 64px;
+}
+
+.settings-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+}
+
+.settings-options {
+  display: flex;
+  flex-direction: column;
+  gap: 45px;
+}
+
+.settings-category {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.settings-category h2 {
+  margin: 0 0 8px;
+  font-size: 28px;
+}
+
+.settings-category label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.settings-category input {
+  width: 20px;
+  height: 20px;
+  accent-color: #ffffff;
+  cursor: pointer;
+}
+
+.settings-preview {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 540px;
+}
+
+.settings-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 15px;
+  padding: 25px;
+  background-color: #555555;
+  border-radius: 12px;
+  font-size: 18px;
+}
+
+.settings-summary button {
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: not-allowed;
+}
+
+.settings-summary button img {
+  display: block;
+  width: 130px;
+  height: auto;
+}
